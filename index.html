@@ -12,347 +12,70 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VForce One — Airsoft com técnica, não com adrenalina barata</title>
-<meta name="description" content="VForce One — equipamentos de airsoft testados em campo, e-books táticos e conteúdo de segurança. Encontre nossos produtos na Amazon, Mercado Livre e TikTok.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="description" content="VForce One — indicações de equipamentos de airsoft, e-books táticos e conteúdo de segurança. Encontre nossos produtos na Amazon, Mercado Livre e TikTok.">
+<meta name="theme-color" content="#000000">
 <style>
-  :root{
-    --bg-0:#14170f;
-    --bg-1:#1c2118;
-    --bg-2:#252c1f;
-    --line:#3a4331;
-    --sand:#c9bfa5;
-    --sand-dim:#8e8a76;
-    --paper:#ede9de;
-    --brass:#b3803f;
-    --signal:#e0611f;
-    --signal-dim:#7a3616;
-    --radius:2px;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
-  }
-  body{
-    margin:0;
-    background:var(--bg-0);
-    color:var(--paper);
-    font-family:'IBM Plex Sans', -apple-system, Segoe UI, Roboto, sans-serif;
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;}
-  .mono{font-family:'IBM Plex Mono', ui-monospace, monospace;}
-  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
-
-  /* ---- header ---- */
-  header{
-    position:sticky; top:0; z-index:50;
-    background:rgba(20,23,15,0.92);
-    backdrop-filter:blur(6px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
-  .brand{
-    font-family:'Oswald', sans-serif;
-    font-weight:600;
-    letter-spacing:0.14em;
-    font-size:18px;
-    text-decoration:none;
-    color:var(--paper);
-  }
-  .brand span{color:var(--signal);}
-  nav.links{display:flex; gap:28px;}
-  nav.links a{
-    font-size:13px;
-    text-transform:uppercase;
-    letter-spacing:0.08em;
-    text-decoration:none;
-    color:var(--sand);
-    font-family:'IBM Plex Mono', monospace;
-  }
-  nav.links a:hover, nav.links a:focus-visible{color:var(--signal);}
-  .nav-cta{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    text-transform:uppercase;
-    letter-spacing:0.08em;
-    color:var(--bg-0);
-    background:var(--signal);
-    padding:9px 16px;
-    border-radius:var(--radius);
-    text-decoration:none;
-    white-space:nowrap;
-  }
-  .nav-cta:hover, .nav-cta:focus-visible{background:var(--paper);}
-  .menu-btn{display:none;}
-
-  /* ---- hero ---- */
-  .hero{
-    padding:96px 0 72px;
-    border-bottom:1px solid var(--line);
-    position:relative;
-    overflow:hidden;
-  }
-  .hero::before{
-    content:"";
-    position:absolute; inset:0;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size:64px 64px;
-    opacity:0.18;
-    mask-image:linear-gradient(to bottom, black, transparent 85%);
-  }
-  .hero-inner{position:relative;}
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--signal);
-    display:flex; align-items:center; gap:10px;
-    margin-bottom:22px;
-  }
-  .eyebrow::before{
-    content:"";
-    width:8px; height:8px;
-    background:var(--signal);
-    display:inline-block;
-    border-radius:1px;
-  }
-  h1{
-    font-family:'Oswald', sans-serif;
-    font-weight:600;
-    font-size:clamp(34px, 6vw, 62px);
-    line-height:1.04;
-    letter-spacing:-0.01em;
-    margin:0 0 22px;
-    max-width:15ch;
-  }
-  h1 em{
-    font-style:normal;
-    color:var(--brass);
-  }
-  .hero p.lead{
-    font-size:18px;
-    color:var(--sand);
-    max-width:52ch;
-    margin:0 0 36px;
-  }
-  .hero-ctas{display:flex; flex-wrap:wrap; gap:14px;}
-  .btn{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    text-transform:uppercase;
-    letter-spacing:0.06em;
-    padding:14px 22px;
-    border-radius:var(--radius);
-    text-decoration:none;
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    border:1px solid var(--line);
-  }
-  .btn-primary{background:var(--signal); color:var(--bg-0); border-color:var(--signal);}
-  .btn-primary:hover, .btn-primary:focus-visible{background:#f27a3d;}
-  .btn-ghost{background:transparent; color:var(--paper);}
-  .btn-ghost:hover, .btn-ghost:focus-visible{border-color:var(--sand); color:var(--sand);}
-
-  .hero-stats{
-    margin-top:56px;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    border-top:1px solid var(--line);
-    padding-top:24px;
-    max-width:640px;
-  }
-  .hero-stats div{padding-right:16px;}
-  .hero-stats .num{
-    font-family:'Oswald', sans-serif;
-    font-size:26px;
-    color:var(--paper);
-    display:block;
-  }
-  .hero-stats .lbl{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    text-transform:uppercase;
-    letter-spacing:0.06em;
-    color:var(--sand-dim);
-  }
-
-  /* ---- section shared ---- */
-  section{padding:80px 0; border-bottom:1px solid var(--line);}
-  .sec-head{max-width:640px; margin-bottom:48px;}
-  .sec-head .eyebrow{color:var(--brass);}
-  .sec-head .eyebrow::before{background:var(--brass);}
-  h2{
-    font-family:'Oswald', sans-serif;
-    font-weight:600;
-    font-size:clamp(26px,4vw,38px);
-    margin:0 0 14px;
-    letter-spacing:-0.01em;
-  }
-  .sec-head p{color:var(--sand); font-size:16px; margin:0;}
-
-  /* ---- posicionamento ---- */
-  .pillars{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:1px;
-    background:var(--line);
-    border:1px solid var(--line);
-  }
-  .pillar{background:var(--bg-1); padding:28px;}
-  .pillar .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px; color:var(--signal);
-    text-transform:uppercase; letter-spacing:0.08em;
-  }
-  .pillar h3{font-family:'Oswald', sans-serif; font-size:19px; margin:10px 0 8px; font-weight:600;}
-  .pillar p{font-size:14px; color:var(--sand); margin:0;}
-
-  /* ---- quadros fixos: dossier cards ---- */
-  .dossier-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
-    gap:18px;
-  }
-  .dossier{
-    position:relative;
-    background:var(--bg-1);
-    border:1px solid var(--line);
-    padding:22px;
-    border-radius:var(--radius);
-  }
-  .dossier::before, .dossier::after{
-    content:"";
-    position:absolute;
-    width:14px; height:14px;
-    border:2px solid var(--brass);
-  }
-  .dossier::before{ top:-1px; left:-1px; border-right:none; border-bottom:none; }
-  .dossier::after{ bottom:-1px; right:-1px; border-left:none; border-top:none; }
-  .dossier .idx{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px; color:var(--sand-dim);
-  }
-  .dossier h3{
-    font-family:'Oswald', sans-serif;
-    font-size:18px; font-weight:600;
-    margin:8px 0 8px;
-  }
-  .dossier p{font-size:14px; color:var(--sand); margin:0 0 14px;}
-  .dossier .meta{
-    display:flex; justify-content:space-between;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px; color:var(--sand-dim);
-    text-transform:uppercase; letter-spacing:0.04em;
-    border-top:1px dashed var(--line);
-    padding-top:10px;
-  }
-
-  /* ---- e-books ---- */
-  .ebook-list{display:flex; flex-direction:column; border-top:1px solid var(--line);}
-  .ebook-row{
-    display:grid;
-    grid-template-columns:60px 1fr auto;
-    align-items:center;
-    gap:20px;
-    padding:26px 0;
-    border-bottom:1px solid var(--line);
-  }
-  .ebook-row .n{
-    font-family:'Oswald', sans-serif;
-    font-size:28px; color:var(--line-num, var(--brass));
-    opacity:0.6;
-  }
-  .ebook-row h3{font-family:'Oswald', sans-serif; font-size:19px; margin:0 0 6px; font-weight:600;}
-  .ebook-row p{margin:0; color:var(--sand); font-size:14px; max-width:56ch;}
-  .ebook-row .go{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px; text-transform:uppercase; letter-spacing:0.06em;
-    color:var(--signal); text-decoration:none;
-    white-space:nowrap;
-    border-bottom:1px solid var(--signal-dim);
-    padding-bottom:2px;
-  }
-  .ebook-row .go:hover, .ebook-row .go:focus-visible{color:var(--paper); border-color:var(--paper);}
-
-  /* ---- funil / canais ---- */
-  .channels{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:18px;
-  }
-  .channel{
-    background:var(--bg-1);
-    border:1px solid var(--line);
-    padding:26px;
-    border-radius:var(--radius);
-    text-decoration:none;
-    color:var(--paper);
-    display:block;
-    transition:transform 0.15s ease, border-color 0.15s ease;
-  }
-  .channel:hover, .channel:focus-visible{border-color:var(--signal); transform:translateY(-2px);}
-  .channel .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px; color:var(--sand-dim);
-    text-transform:uppercase; letter-spacing:0.08em;
-  }
-  .channel h3{font-family:'Oswald', sans-serif; font-size:20px; margin:10px 0 6px; font-weight:600;}
-  .channel p{font-size:14px; color:var(--sand); margin:0 0 16px;}
-  .channel .arrow{font-family:'IBM Plex Mono', monospace; color:var(--signal); font-size:13px;}
-
-  /* ---- safety strip ---- */
-  .safety{
-    background:var(--bg-2);
-    border-top:1px solid var(--line);
-    border-bottom:1px solid var(--line);
-    padding:40px 0;
-  }
-  .safety .wrap{display:flex; align-items:center; gap:20px; flex-wrap:wrap;}
-  .safety .icon{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px; color:var(--bg-0); background:var(--brass);
-    padding:6px 10px; border-radius:var(--radius); text-transform:uppercase; letter-spacing:0.06em;
-  }
-  .safety p{margin:0; color:var(--sand); font-size:14px; max-width:70ch;}
-
-  /* ---- footer ---- */
-  footer{padding:48px 0 40px;}
-  .foot-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;}
-  .foot-grid .brand{display:block; margin-bottom:10px;}
-  .foot-grid p{color:var(--sand-dim); font-size:13px; max-width:40ch; margin:0;}
-  .foot-links{display:flex; gap:20px; flex-wrap:wrap;}
-  .foot-links a{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px; text-transform:uppercase; letter-spacing:0.06em;
-    color:var(--sand); text-decoration:none;
-  }
-  .foot-links a:hover, .foot-links a:focus-visible{color:var(--signal);}
-  .fine{
-    margin-top:32px; padding-top:20px; border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--sand-dim);
-  }
-
-  :focus-visible{outline:2px solid var(--signal); outline-offset:2px;}
-
-  @media (max-width: 860px){
-    .pillars{grid-template-columns:1fr;}
-    .channels{grid-template-columns:1fr;}
-    nav.links{display:none;}
-  }
-  @media (max-width: 560px){
-    .hero-stats{grid-template-columns:repeat(3,1fr); gap:8px;}
-    .ebook-row{grid-template-columns:40px 1fr; }
-    .ebook-row .go{grid-column:1 / -1;}
-  }
+:root{--bg:#000;--bg2:#0a0a0c;--card:#161618;--card2:#1d1d1f;--line:rgba(255,255,255,.12);--text:#f5f5f7;--muted:#a1a1a6;--orange:#ff6a00;--orange2:#ff8a3d;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--orange2);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(10,10,12,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:32px;height:56px}
+.brand{font-weight:800;letter-spacing:.04em;font-size:17px;white-space:nowrap}
+.brand span{color:var(--orange)}
+.links{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.nav-cta{background:var(--orange);color:#fff!important;padding:8px 16px;border-radius:980px;font-size:14px;font-weight:600;white-space:nowrap}
+.nav-cta:hover{background:var(--orange2)}
+.hero{padding:168px 0 110px;text-align:center;background:radial-gradient(900px 480px at 50% -80px,rgba(255,106,0,.28),transparent 65%),linear-gradient(180deg,#141416,#000)}
+.eyebrow{color:var(--orange2);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,80px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:18px auto 22px;max-width:900px}
+h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:clamp(18px,2.4vw,24px);color:var(--muted);max-width:720px;margin:0 auto 36px;line-height:1.45}
+.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:14px 28px;border-radius:980px;font-weight:600;font-size:16px;transition:transform .2s,background .2s}
+.btn:hover{transform:scale(1.03)}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:var(--text)}
+.hero-stats{display:flex;gap:56px;justify-content:center;margin-top:72px;flex-wrap:wrap}
+.hero-stats .num{display:block;font-size:40px;font-weight:800;letter-spacing:-.02em}
+.hero-stats .lbl{color:var(--muted);font-size:14px}
+section{padding:110px 0}
+section:nth-of-type(even){background:var(--bg2)}
+.sec-head{max-width:760px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.025em;line-height:1.08;margin:14px 0 16px;font-weight:800}
+.sec-head p{color:var(--muted);font-size:19px;margin:0}
+.pillars,.dossier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.pillar,.dossier{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.pillar h3,.dossier h3{font-size:22px;margin:12px 0 10px;letter-spacing:-.01em}
+.pillar p,.dossier p{color:var(--muted);margin:0}
+.tag,.idx{color:var(--orange2);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.meta{display:flex;gap:10px;margin-top:20px}
+.meta span{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 12px;border-radius:980px}
+.ebook-list{display:grid;gap:16px}
+.ebook-row{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.ebook-row h3{margin:0;font-size:20px}
+.ebook-row p{color:var(--muted);margin:6px 0 0}
+.ebook-row .go{margin-left:auto;color:var(--orange2);font-weight:600;white-space:nowrap}
+.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 48px}
+.channel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+a.channel:hover{border-color:rgba(255,106,0,.6);transform:translateY(-2px)}
+.channel h3,.channel h4{margin:0;font-size:18px;letter-spacing:-.01em}
+.channel p{color:var(--muted);margin:0;font-size:15px;flex:1}
+.channel .arrow{color:var(--orange2);font-weight:600;font-size:15px}
+h3.group{font-size:26px;letter-spacing:-.02em;margin:56px 0 20px}
+.safety{background:rgba(255,106,0,.1);border:1px solid rgba(255,106,0,.35);border-radius:var(--r);padding:26px 30px;color:#ffd9bd;margin-top:48px}
+footer{padding:70px 0 44px;border-top:1px solid var(--line);background:#000}
+.foot-grid{display:flex;gap:48px;flex-wrap:wrap;justify-content:space-between}
+.foot-links{display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:15px}
+.foot-links a:hover{color:var(--text)}
+.fine{color:#6e6e73;font-size:13px;margin-top:36px;line-height:1.6}
+.mono{font-variant-numeric:tabular-nums}
+@media(max-width:760px){.links{display:none}.nav{gap:16px}.nav-cta{margin-left:auto}section{padding:76px 0}.hero{padding:140px 0 84px}.hero-stats{gap:34px}}
 </style>
 </head>
 <body>
@@ -360,7 +83,7 @@
 <header>
   <div class="nav wrap">
     <a href="#topo" class="brand">VFORCE <span>ONE</span></a>
-    <nav class="links">
+    <nav class="links" aria-label="Navegação principal">
       <a href="#pilares">Posicionamento</a>
       <a href="#conteudo">Conteúdo</a>
       <a href="#ebooks">E-books</a>
@@ -371,17 +94,18 @@
   </div>
 </header>
 
+<main>
 <section class="hero" id="topo">
   <div class="wrap hero-inner">
     <div class="eyebrow">Equipamento · Técnica · Segurança</div>
     <h1>Airsoft levado a sério, do equipamento ao <em>treino</em>.</h1>
-    <p class="lead">Réplicas GBB testadas em campo, acessórios táticos e e-books com treino e manutenção — para quem trata o esporte com responsabilidade, não como cenário de filme.</p>
+    <p class="lead">Réplicas AEG, GBB e GBBR, acessórios táticos e e-books com treino e manutenção — para quem trata o esporte com responsabilidade, não como cenário de filme.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#canais">Ver produtos nas lojas</a>
       <a class="btn btn-ghost" href="#ebooks">Conhecer os e-books</a>
     </div>
     <div class="hero-stats">
-      <div><span class="num mono">100%</span><span class="lbl">Testado em campo</span></div>
+      <div><span class="num mono">44</span><span class="lbl">Indicações com link</span></div>
       <div><span class="num mono">3</span><span class="lbl">Canais de venda</span></div>
       <div><span class="num mono">04</span><span class="lbl">Guias táticos</span></div>
     </div>
@@ -403,13 +127,13 @@
       </div>
       <div class="pillar">
         <div class="tag">Prova</div>
-        <h3>Testado em campo real</h3>
-        <p>Sem review patrocinado disfarçado — cada equipamento é usado antes de recomendado.</p>
+        <h3>Indicação com critério</h3>
+        <p>Sem review patrocinado disfarçado. Quando um produto for testado por nós, isso estará dito com todas as letras.</p>
       </div>
       <div class="pillar">
         <div class="tag">Comunidade</div>
         <h3>Feito com quem joga</h3>
-        <p>Equipes, campos e clubes de tiro parceiros validam o conteúdo antes de ir ao ar.</p>
+        <p>Conteúdo feito para quem joga, ouvindo a comunidade e corrigindo em público quando errarmos.</p>
       </div>
     </div>
   </div>
@@ -523,8 +247,8 @@
       <p>Comprando pelos links abaixo, você apoia a VForce One sem pagar nada a mais — são links de afiliado do Mercado Livre. Preços e disponibilidade são do anúncio e podem mudar.</p>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">GBB / GBBR premium — destaque</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">GBB / GBBR premium — destaque</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/15UrFuP" target="_blank" rel="noopener sponsored">
         <span class="tag">Destaque VForce</span>
         <h3>Rifle Rossi Fury URGI GBBR</h3>
@@ -563,8 +287,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">AEG — custo-benefício e volume</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">AEG — custo-benefício e volume</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/1cGNo3z" target="_blank" rel="noopener sponsored">
         <span class="tag">Rifle AEG</span>
         <h3>Rifle AEG Rossi Neptune 10 Short TAN</h3>
@@ -597,8 +321,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">Segurança primeiro</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">Segurança primeiro</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/1dYjjEq" target="_blank" rel="noopener sponsored">
         <span class="tag">Proteção ocular</span>
         <h3>Óculos de Proteção Aurok com Case</h3>
@@ -625,8 +349,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">Consumível</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">Consumível</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/1sD4rEj" target="_blank" rel="noopener sponsored">
         <span class="tag">BBs 0,20g</span>
         <h3>BBs Leão 0,20g 6mm — 5.000</h3>
@@ -677,8 +401,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">Upgrades</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">Upgrades</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/18pdjKq" target="_blank" rel="noopener sponsored">
         <span class="tag">Red dot</span>
         <h3>Red Dot Vector Victoptics 1x35</h3>
@@ -711,8 +435,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">Loadout</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">Loadout</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/1R6oP3k" target="_blank" rel="noopener sponsored">
         <span class="tag">Mochila tática</span>
         <h3>Mochila Tática Invictus Seal 2.0 40L</h3>
@@ -799,8 +523,8 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Oswald',sans-serif;font-weight:600;margin:0 0 16px;">Camping</h3>
-    <div class="channels" style="margin-bottom:40px;">
+    <h3 class="group">Camping</h3>
+    <div class="channels">
       <a class="channel" href="https://meli.la/164MFvD" target="_blank" rel="noopener sponsored">
         <span class="tag">Kit camping</span>
         <h3>Kit Camping Barraca + Colchão</h3>
@@ -815,7 +539,7 @@
       </a>
     </div>
 
-    <p style="color:var(--sand);font-size:14px;margin:32px 0 0;">Airsoft é esporte de simulação para maiores de 18 anos, em campos autorizados, com proteção ocular e transporte correto da réplica (ponta laranja).</p>
+    <p class="safety">Airsoft é esporte de simulação para maiores de 18 anos, em campos autorizados, com proteção ocular e transporte correto da réplica (ponta laranja).</p>
   </div>
 </section>
 
@@ -852,11 +576,12 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a href="#topo" class="brand">VFORCE <span style="color:var(--signal)">ONE</span></a>
+        <a href="#topo" class="brand">VFORCE <span>ONE</span></a>
         <p>Conteúdo e equipamento de airsoft para quem trata o esporte com seriedade.</p>
       </div>
       <div class="foot-links">
@@ -866,7 +591,7 @@
         <a href="#canais">Canais</a>
       </div>
     </div>
-    <div class="fine">© <span id="year"></span> VForce One. Links de venda ainda não cadastrados — veja o README para saber onde atualizá-los.</div>
+    <div class="fine">© <span id="year"></span> VForce One. Alguns links são de afiliado: comprando por eles, você apoia a VForce One sem pagar nada a mais. Airsoft é esporte para maiores de 18 anos, em campos autorizados, com proteção ocular e transporte correto da réplica (ponta laranja).</div>
   </div>
 </footer>
 
